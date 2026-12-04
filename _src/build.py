@@ -19,6 +19,10 @@ pages = {
  "avis-clients.html": pages_other.avis(),
  "mentions-legales.html": pages_other.mentions(),
 }
+import pages_city
+pages.update(pages_city.build())
+import pages_services
+pages.update(pages_services.build())
 for k, v in pages.items(): w(k, v)
 
 import blog_render
@@ -97,7 +101,7 @@ today = "2026-12-04"
 urls = [u for u in OLD_URLS if u not in REDIR]
 for extra in ["/avis-clients", "/mentions-legales"] + BLOG_URLS:
     if extra not in urls: urls.append(extra)
-fresh = {"/", "/agence-web-rouen", "/realisations", "/avis-clients", "/mentions-legales", "/blog"} | set(BLOG_URLS)
+fresh = {"/", "/agence-web-rouen", *("/agence-web-"+c["slug"] for c in pages_city.CITIES), "/zones","/services","/metiers","/faq","/creation-site-internet-rouen","/refonte-site-internet-rouen","/referencement-naturel-rouen","/fiche-google-business-profile-rouen","/visibilite-chatgpt-geo","/audit-seo-geo","/accompagnement-seo-geo", "/realisations", "/avis-clients", "/mentions-legales", "/blog"} | set(BLOG_URLS)
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in urls:
     sm += f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{today}</lastmod>" if u in fresh else "") + "</url>\n"
