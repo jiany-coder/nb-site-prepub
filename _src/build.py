@@ -60,6 +60,7 @@ export async function onRequest(ctx) {{
   }}
   const p = url.pathname.length > 1 ? url.pathname.replace(/\\/+$/, "") : "/";
   if (REDIR[p]) return Response.redirect(SITE + REDIR[p], 301);
+  if (p.startsWith("/_src")) return new Response("Not found", {{ status: 404 }});
 
   const a = await ctx.env.ASSETS.fetch(req);
   if (a.status !== 404) return a;
