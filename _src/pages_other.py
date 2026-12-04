@@ -169,7 +169,15 @@ def realisations():
             ("Multi Taille Services","Élagage et espaces verts autour de Lisieux : site sur son domaine, référencement local.","https://multi-taille-services.online/"),
             ("Lepecq Élagage","Élagage autour de Caen : site reconstruit hors de sa plateforme d'origine, pages locales.","https://lepecq-elagage.online/"),
             ("Entreprise Georges","Élagage et espaces verts autour de Vannes : site avec avis et photos de la fiche Google.","https://espacevert-delorme.online/"),
-            ("Reprise Auto Express","Rachat de véhicules dans le Morbihan : une page par ville, référencement local.","https://repriseautoexpress.online/")]
+            ("Reprise Auto Express","Rachat de véhicules dans le Morbihan : une page par ville, référencement local.","https://repriseautoexpress.online/"),
+            ("VB Couverture Rouen","Couvreur à Rouen : site de couverture avec pages par intervention.","https://vbcouverturerouen.fr/"),
+            ("Mont-Saint-Aignan Toiture","Couvreur à Mont-Saint-Aignan : site centré sur les fuites et la réparation de toiture.","https://montsaintaignan-toiture.fr/"),
+            ("BPB Couverture","Couverture et étanchéité à Yvetot, Seine-Maritime et Eure.","https://bp-etancheite.fr/"),
+            ("VB Couverture Manche","Couvreur à Cherbourg-en-Cotentin : réparation, rénovation et zinguerie.","https://vbcouverture50.fr/"),
+            ("VB Couverture Mayenne","Couvreur en Mayenne : réparation et rénovation de toiture.","https://vbcouverturemayenne.fr/"),
+            ("H&amp;V Humidité","Traitement de l'humidité en Belgique.","https://hvhumidite.be/"),
+            ("Velasco Couvreur","Site de couvreur.","https://velasco-couvreur.fr/"),
+            ("PROBOGEY Rénovation 972","Couvreur en Martinique : pages par commune et blog.","https://probogey-renovation972.com/")]
     oth="".join(f'<a class="card rv" href="{u}" target="_blank" rel="noopener"><h3>{n}</h3><p>{d}</p><span class="more">Voir le site →</span></a>' for n,d,u in others)
     graph=[{"@type":"CollectionPage","url":SITE+path,"name":title,"description":desc,"about":ORG,"dateModified":"2026-12-04"},bc_ld([("Réalisations",path)])]
     body=f'''<main id="main">

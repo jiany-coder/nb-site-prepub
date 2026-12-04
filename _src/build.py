@@ -21,6 +21,9 @@ pages = {
 }
 for k, v in pages.items(): w(k, v)
 
+import blog_render
+BLOG_URLS = blog_render.build(OUT)
+
 # 404 (nécessaire : sans 404.html, Cloudflare Pages renverrait l'accueil avec un code 200)
 w("404.html", head("Page introuvable | Next Business","Cette page n'existe pas ou a été déplacée.","/404",robots="noindex") + header() +
   f'''<main id="main"><section class="phero"><div class="wrap"><h1>Cette page n'existe pas.</h1><p class="sec__lead">Elle a peut-être été déplacée. Revenez à l'accueil ou demandez votre diagnostic gratuit.</p><div class="hero__cta"><a class="btn" href="/">Accueil</a><a class="btn btn--ghost" href="/#diagnostic">Diagnostic gratuit</a></div></div></section></main>''' + footer())
@@ -65,6 +68,15 @@ export async function onRequest(ctx) {{
   const a = await ctx.env.ASSETS.fetch(req);
   if (a.status !== 404) return a;
 
+  // page /blog : on ajoute la liste des nouveaux articles en haut de l'ancienne page
+  if (p === "/blog") {{
+    const old = await fetch(OLD + "/blog", {{ headers: {{ "user-agent": req.headers.get("user-agent") || "" }} }});
+    const block = await (await ctx.env.ASSETS.fetch(new Request(url.origin + "/assets/blog-new.html"))).text();
+    const h = new Headers(old.headers); h.delete("x-robots-tag");
+    return new HTMLRewriter().on("main", {{ element(el) {{ el.prepend(block, {{ html: true }}); }} }})
+      .transform(new Response(old.body, {{ status: old.status, headers: h }}));
+  }}
+
   // page pas encore refaite : on la sert depuis l'ancien déploiement
   const r = await fetch(OLD + url.pathname + url.search, {{
     method: req.method,
@@ -83,9 +95,9 @@ export async function onRequest(ctx) {{
 # sitemap : anciennes URL sans les doublons redirigés + nouvelles pages
 today = "2026-12-04"
 urls = [u for u in OLD_URLS if u not in REDIR]
-for extra in ["/avis-clients", "/mentions-legales"]:
+for extra in ["/avis-clients", "/mentions-legales"] + BLOG_URLS:
     if extra not in urls: urls.append(extra)
-fresh = {"/", "/agence-web-rouen", "/realisations", "/avis-clients", "/mentions-legales"}
+fresh = {"/", "/agence-web-rouen", "/realisations", "/avis-clients", "/mentions-legales", "/blog"} | set(BLOG_URLS)
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in urls:
     sm += f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{today}</lastmod>" if u in fresh else "") + "</url>\n"

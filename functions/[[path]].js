@@ -17,6 +17,15 @@ export async function onRequest(ctx) {
   const a = await ctx.env.ASSETS.fetch(req);
   if (a.status !== 404) return a;
 
+  // page /blog : on ajoute la liste des nouveaux articles en haut de l'ancienne page
+  if (p === "/blog") {
+    const old = await fetch(OLD + "/blog", { headers: { "user-agent": req.headers.get("user-agent") || "" } });
+    const block = await (await ctx.env.ASSETS.fetch(new Request(url.origin + "/assets/blog-new.html"))).text();
+    const h = new Headers(old.headers); h.delete("x-robots-tag");
+    return new HTMLRewriter().on("main", { element(el) { el.prepend(block, { html: true }); } })
+      .transform(new Response(old.body, { status: old.status, headers: h }));
+  }
+
   // page pas encore refaite : on la sert depuis l'ancien déploiement
   const r = await fetch(OLD + url.pathname + url.search, {
     method: req.method,
