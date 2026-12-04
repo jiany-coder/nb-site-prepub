@@ -6,7 +6,7 @@ HOME_REV = ["steven","Leane LD","lebret enzo","fouad azizi","Romy Legrand","lily
 
 FAQ = [
 ("Que comprend la création ou la refonte de site à 500 € ?",
- "<p>Un site vitrine pensé pour faire appeler : pages de vos services, page contact, numéro et bouton de devis visibles sur mobile, textes écrits pour Google et pour les assistants IA, mise en ligne et déclaration à Google Search Console. Si vous avez déjà un site, on peut le refaire en gardant ce qui fonctionne. Le contenu exact (nombre de pages, photos, textes) est fixé ensemble pendant le diagnostic, avant tout paiement.</p>"),
+ "<p>Un site de 30 pages pensé pour faire appeler, avec 30 mots-clés travaillés en référencement naturel : pages de vos services et des villes où vous intervenez, page contact, numéro et bouton de devis visibles sur mobile, textes écrits pour Google et pour les assistants IA, mise en ligne et déclaration à Google Search Console. Si vous avez déjà un site, on peut le refaire en gardant ce qui fonctionne. Avec l'accompagnement mensuel, un article de blog s'ajoute chaque mois.</p>"),
 ("Que comprend l'accompagnement à 200 € par mois ?",
  "<p>Un audit de départ et une stratégie, le référencement naturel de votre site, l'optimisation de votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires (NAP), un article de blog par mois, le travail de visibilité sur ChatGPT et les autres assistants IA (GEO), puis des optimisations et un suivi réguliers.</p>"),
 ("Dois-je obligatoirement acheter un site ?",
@@ -48,7 +48,7 @@ CURVES = [
 
 def build():
     title = "Next Business | Agence web pour artisans : site internet et visibilité Google"
-    desc = "Site internet à 500 € et accompagnement Google et IA à 200 €/mois pour artisans et PME. 5,0 sur Google (58 avis), clients 1ers sur Google Maps. Diagnostic gratuit."
+    desc = "Site de 30 pages à 500 € et accompagnement Google et IA à 200 €/mois pour artisans et PME. 5,0 sur Google (58 avis), clients 1ers sur Google Maps. Diagnostic gratuit."
     ld = {"@context":"https://schema.org","@graph":[
       {"@type":["ProfessionalService","Organization"],"@id":SITE+"/#organization","name":"Next Business","url":SITE+"/","telephone":"+33645731340",
        "slogan":"Développer votre business est notre métier",
@@ -122,7 +122,7 @@ def build():
 <p>Un site rapide, clair sur mobile, pensé pour faire appeler.</p>
 <div class="plan__price"><b>500 €</b><span>une fois</span></div>
 <p class="plan__terms">TVA non applicable</p>
-<ul><li>Pages de vos services, écrites pour Google</li><li>Téléphone et demande de devis visibles partout</li><li>Rapide sur mobile</li><li>Mise en ligne et Google Search Console</li><li>Refonte possible de votre site actuel</li></ul>
+<ul><li><strong>30 pages</strong> : vos services, vos villes, contact</li><li><strong>30 mots-clés</strong> travaillés en référencement naturel</li><li>Téléphone et demande de devis visibles partout</li><li>Rapide sur mobile</li><li>Mise en ligne et Google Search Console</li><li>Refonte possible de votre site actuel</li></ul>
 <a class="btn btn--ghost" style="color:#0B0F1A;border-color:rgba(11,15,26,.25)" href="#diagnostic">Parler de mon site</a>
 </div>
 </div>
