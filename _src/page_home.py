@@ -6,9 +6,9 @@ HOME_REV = ["steven","Leane LD","lebret enzo","fouad azizi","Romy Legrand","lily
 
 FAQ = [
 ("Que comprend la création ou la refonte de site à 500 € ?",
- "<p>Un site de 30 pages pensé pour faire appeler, avec 30 mots-clés travaillés en référencement naturel : pages de vos services et des villes où vous intervenez, page contact, numéro et bouton de devis visibles sur mobile, textes écrits pour Google et pour les assistants IA, mise en ligne et déclaration à Google Search Console. Si vous avez déjà un site, on peut le refaire en gardant ce qui fonctionne. Avec l'accompagnement mensuel, un article de blog s'ajoute chaque mois.</p>"),
+ "<p>Un site de 30 pages pensé pour faire appeler, avec 30 mots-clés travaillés en référencement naturel : pages de vos services et des villes où vous intervenez, page contact, numéro et bouton de devis visibles sur mobile, textes écrits pour Google et pour les assistants IA, mise en ligne et déclaration à Google Search Console. Si vous avez déjà un site, on peut le refaire en gardant ce qui fonctionne. Avec l'accompagnement mensuel, de nouveaux articles de blog s'ajoutent chaque mois.</p>"),
 ("Que comprend l'accompagnement à 200 € par mois ?",
- "<p>Un audit de départ et une stratégie, le référencement naturel de votre site, l'optimisation de votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires (NAP), un article de blog par mois, le travail de visibilité sur ChatGPT et les autres assistants IA (GEO), puis des optimisations et un suivi réguliers.</p>"),
+ "<p>Un audit de départ et une stratégie, le référencement naturel de votre site, l'optimisation de votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires (NAP), des articles de blog chaque mois, le travail de visibilité sur ChatGPT et les autres assistants IA (GEO), puis des optimisations et un suivi réguliers.</p>"),
 ("Dois-je obligatoirement acheter un site ?",
  "<p>Non. Si votre site actuel est adapté, vous pouvez prendre uniquement l'accompagnement à 200 € par mois. On vous dit franchement pendant le diagnostic si votre site peut progresser tel quel ou s'il vous freine.</p>"),
 ("Pourquoi un engagement de 12 mois ?",
@@ -20,7 +20,7 @@ FAQ = [
 ("Est-ce adapté à mon métier ?",
  "<p>Nous travaillons surtout pour les artisans et les entreprises de service locales : électricien, couvreur, plaquiste, paysagiste, élagueur, rénovation, déménagement… Si vos clients vous cherchent sur Google dans une zone précise, l'accompagnement est fait pour vous. Le diagnostic sert justement à le vérifier.</p>"),
 ("Comment se déroule l'accompagnement ?",
- "<p>Un diagnostic gratuit de 15 minutes, puis un audit de votre présence en ligne. Ensuite on crée ou on refait le site si besoin, on travaille la fiche Google et le référencement, et on publie un article chaque mois. Vous avez un seul interlocuteur, joignable par téléphone ou WhatsApp, et un point régulier avec les chiffres.</p>"),
+ "<p>Un diagnostic gratuit de 15 minutes, puis un audit de votre présence en ligne. Ensuite on crée ou on refait le site si besoin, on travaille la fiche Google et le référencement, et on publie des articles de blog chaque mois. Vous avez un seul interlocuteur, joignable par téléphone ou WhatsApp, et un point régulier avec les chiffres.</p>"),
 ]
 
 FEAT = [
@@ -28,7 +28,7 @@ FEAT = [
 ("seo","Référencement naturel (SEO)","Pages par service et par ville, titres, maillage, vitesse : ce que Google lit pour vous classer.","Vous apparaissez quand un client tape votre métier et votre ville."),
 ("map","Fiche Google Business Profile","Catégories, services, photos, publications, réponses aux avis.","La carte Google est souvent le premier endroit où un client choisit son artisan."),
 ("nap","Cohérence NAP","Même nom, même adresse, même téléphone sur Google, PagesJaunes, annuaires et réseaux.","Google fait davantage confiance à une entreprise dont les informations concordent partout."),
-("blog","Un article de blog par mois","Un article qui répond à une vraie question de vos clients, sur votre métier et votre zone.","Votre site se renforce chaque mois et répond aux questions que l'on pose aux IA."),
+("blog","Des articles de blog chaque mois","Des articles qui répondent aux vraies questions de vos clients, sur votre métier et votre zone.","Votre site se renforce chaque mois et répond aux questions que l'on pose aux IA."),
 ("ai","Visibilité sur les IA (GEO)","On teste ce que ChatGPT, Perplexity ou Gemini répondent sur votre métier et on travaille vos contenus.","De plus en plus de clients demandent « un bon couvreur à côté de chez moi » à une IA."),
 ("loop","Optimisations et suivi","On regarde les chiffres Search Console et fiche Google, on corrige, on vous montre l'évolution.","Rien n'est laissé en l'état : ce qui ne marche pas est changé."),
 ]
@@ -86,8 +86,8 @@ def build():
 <div class="wrap hero__grid">
 <div>
 <span class="kicker"><i></i>Artisans et PME · France, Belgique, Suisse, Lux.</span>
-<h1 id="h1">Next Business, l'agence web qui fait <span class="grad">sonner le téléphone</span> des artisans.</h1>
-<p class="lead">On crée votre site, on travaille votre fiche Google et on vous fait remonter sur Google et dans les réponses de ChatGPT. <strong>Nos clients sont premiers sur « électricien Rouen », « couvreur Liège » ou « plaquiste Dieppe ».</strong></p>
+<h1 id="h1">Next Business, l'agence web qui vous met <span class="grad">premier sur Google</span> dans votre ville.</h1>
+<p class="lead">Site internet, fiche Google, référencement sur Google et sur ChatGPT : on travaille pour que ce soit vous que l'on trouve, et vous que l'on appelle, quand un client cherche votre métier près de chez lui. <strong>Électriciens, couvreurs, plaquistes, élagueurs : nos clients sont déjà en tête de Google Maps.</strong></p>
 <div class="hero__cta"><a class="btn btn--xl" href="#diagnostic">Diagnostic gratuit {I["arr"]}</a><a class="btn btn--ghost btn--xl" href="#offre">Voir l'offre et les tarifs</a></div>
 <p class="hero__note">15 minutes, offert, sans engagement · ou appelez le <a class="link" href="{TEL_HREF}">{TEL}</a></p>
 <div class="trust">
@@ -114,7 +114,7 @@ def build():
 <p>Pour recevoir plus de demandes, chaque mois.</p>
 <div class="plan__price"><b>200 €</b><span>/ mois</span></div>
 <p class="plan__terms">Engagement 12 mois · TVA non applicable</p>
-<ul><li>Audit initial et stratégie</li><li>Référencement naturel (SEO)</li><li>Optimisation de votre fiche Google Business Profile</li><li>Cohérence de vos coordonnées partout (NAP)</li><li>Un article de blog par mois</li><li>Visibilité sur ChatGPT et les IA (GEO)</li><li>Optimisations et suivi réguliers</li></ul>
+<ul><li>Audit initial et stratégie</li><li>Référencement naturel (SEO)</li><li>Optimisation de votre fiche Google Business Profile</li><li>Cohérence de vos coordonnées partout (NAP)</li><li>Des articles de blog chaque mois</li><li>Visibilité sur ChatGPT et les IA (GEO)</li><li>Optimisations et suivi réguliers</li></ul>
 <a class="btn btn--xl" href="#diagnostic">Diagnostic gratuit {I["arr"]}</a>
 </div>
 <div class="plan rv">
@@ -182,8 +182,8 @@ def build():
 <div class="steps">
 <div class="step rv"><h3>Diagnostic</h3><p>15 minutes, gratuit : votre fiche Google, votre site, vos concurrents sur la carte et sur ChatGPT.</p></div>
 <div class="step rv"><h3>Site, si nécessaire</h3><p>On crée ou on refait le site seulement s'il vous freine. Sinon, on garde le vôtre.</p></div>
-<div class="step rv"><h3>Déploiement</h3><p>Fiche Google, pages par service et par ville, coordonnées alignées, premiers articles.</p></div>
-<div class="step rv"><h3>Suivi</h3><p>Chaque mois : un article, des optimisations et les chiffres, pour corriger ce qui ne marche pas.</p></div>
+<div class="step rv"><h3>Déploiement</h3><p>Fiche Google, pages par service et par ville, coordonnées alignées, premiers articles de blog.</p></div>
+<div class="step rv"><h3>Suivi</h3><p>Chaque mois : des articles de blog, des optimisations et les chiffres, pour corriger ce qui ne marche pas.</p></div>
 </div>
 <div class="hero__cta"><a class="btn" href="#diagnostic">Commencer par le diagnostic {I["arr"]}</a></div>
 </div></section>

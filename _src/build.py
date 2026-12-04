@@ -135,7 +135,7 @@ Contact : 06 45 73 13 40 · diagnostic gratuit de 15 minutes. Note Google : 5,0 
 
 ## Offre
 - Création ou refonte de site internet : 500 € (TVA non applicable, art. 293 B du CGI) : site de 30 pages, 30 mots-clés travaillés en référencement naturel. Facultatif si le site existant est adapté.
-- Accompagnement visibilité Google et IA : 200 € par mois, engagement 12 mois. Comprend audit initial, SEO, fiche Google Business Profile, cohérence NAP, un article de blog par mois, GEO, optimisations et suivi.
+- Accompagnement visibilité Google et IA : 200 € par mois, engagement 12 mois. Comprend audit initial, SEO, fiche Google Business Profile, cohérence NAP, des articles de blog chaque mois, GEO, optimisations et suivi.
 
 ## Résultats clients (captures Google et Search Console, décembre 2026)
 - AMJ Elec, électricien à Rouen : 1er sur Google Maps pour « électricien rouen » ; impressions Google ×3,4 en 13 semaines.

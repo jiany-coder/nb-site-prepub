@@ -90,7 +90,7 @@ def rouen():
 <div class="step rv"><h3>Mesurer sur votre zone</h3><p>Vos recherches clés (« votre métier + Rouen », « + votre commune ») sur la carte, dans les résultats et dans ChatGPT, face aux concurrents que vos clients voient vraiment.</p></div>
 <div class="step rv"><h3>Corriger la fiche Google</h3><p>Catégories, services, zone d'intervention, vraies photos de chantiers, réponses personnalisées à chaque avis.</p></div>
 <div class="step rv"><h3>Des pages qui prouvent</h3><p>Une page par service et par commune où vous travaillez vraiment, avec vos chantiers et vos avis de la commune, pas un texte copié d'une ville à l'autre.</p></div>
-<div class="step rv"><h3>Suivre chaque mois</h3><p>Un article de blog, des corrections et les chiffres Search Console et fiche Google, pour voir ce qui avance.</p></div>
+<div class="step rv"><h3>Suivre chaque mois</h3><p>Des articles de blog, des corrections et les chiffres Search Console et fiche Google, pour voir ce qui avance.</p></div>
 </div>
 <p class="note rv" style="margin-top:28px"><strong>Notre prix à Rouen est le même partout :</strong> 500 € le site (facultatif), 200 € par mois sur 12 mois pour l'accompagnement. Le diagnostic est gratuit. <a class="link" style="color:var(--blue)" href="/#offre">Détail de l'offre</a></p>
 </div></section>
