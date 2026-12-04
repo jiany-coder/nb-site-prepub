@@ -139,7 +139,7 @@ def realisations():
       "141 impressions Google par jour en octobre 2026, une entreprise installée à Tourville-la-Rivière.",
       "Audit SEO et GEO, site amélioré en gardant son identité, articles de blog, fiches Google optimisées pour Rouen et les plateaux.",
       "Impressions Google de 141 à 490 par jour en 9 semaines (×3,5), 19 518 impressions et 219 clics.",
-      ["courbe-bogey-renovation"],None),
+      ["courbe-bogey-renovation"],"avis-bogey-renovation"),
      ("Mat'Innov","Plaquiste, peintre et isolation · Rouen et Dieppe","https://matinnov.com/","matinnov.com",
       "224 impressions Google par jour en novembre 2026, une activité sur Rouen et sur Dieppe.",
       "Fiche Google complète service par service, publications régulières, visibilité locale sur Rouen, Dieppe et Yvetot.",
@@ -211,6 +211,7 @@ def avis():
 <div class="voice rv"><div class="voice__h"><span class="ibox">{I["mic"]}</span><span><b>Mat'Innov</b><span>Plaquiste à Rouen et Dieppe · message vocal</span></span></div><audio controls preload="none" src="/assets/audio/avis-matinnov.mp3"></audio></div>
 <div class="voice rv"><div class="voice__h"><span class="ibox">{I["mic"]}</span><span><b>AMJ Elec</b><span>Électricien à Rouen · message vocal</span></span></div><audio controls preload="none" src="/assets/audio/avis-amj-elec.mp3"></audio></div>
 <div class="voice rv"><div class="voice__h"><span class="ibox">{I["mic"]}</span><span><b>YM Rénov</b><span>Rénovation · message vocal</span></span></div><audio controls preload="none" src="/assets/audio/avis-ym-renov.mp3"></audio></div>
+<div class="voice rv"><div class="voice__h"><span class="ibox">{I["mic"]}</span><span><b>Bogey Rénovation</b><span>Couvreur à Tourville-la-Rivière · message vocal</span></span></div><audio controls preload="none" src="/assets/audio/avis-bogey-renovation.mp3"></audio></div>
 </div>
 <div class="reviews">{rev_html}</div>
 <p class="disclaim">Avis recopiés tels quels depuis notre fiche Google le 4 décembre 2026, sans correction. {NO_TEXT} avis 5 étoiles ne contiennent qu'une note et ne sont pas reproduits ici. Les avis laissés par des proches du dirigeant ne sont pas affichés sur ce site. Google indique que les avis ne sont pas vérifiés.</p>
