@@ -102,7 +102,6 @@ def build():
 </div>
 </div></section>
 
-<div class="logos" aria-label="Quelques clients accompagnés"><div class="logos__t">{marq}</div></div>
 
 <section class="sec panel" id="offre" aria-labelledby="offre-h"><div class="wrap">
 <p class="eyebrow">Offre et tarifs</p>
