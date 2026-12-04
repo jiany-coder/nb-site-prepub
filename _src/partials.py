@@ -51,7 +51,7 @@ def head(title, desc, path, jsonld="", extra_head="", robots="index,follow,max-i
 <link rel="icon" href="/mark.png" type="image/png"><link rel="apple-touch-icon" href="/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/nb.css?v=2">{extra_head}
+<link rel="stylesheet" href="/assets/nb.css?v=3">{extra_head}
 {jsonld}</head>'''
 
 def header():
@@ -65,7 +65,7 @@ def header():
 <a href="/#offre">Tarifs</a>
 <a href="/realisations">Réalisations</a>
 <a href="/avis-clients">Avis</a>
-<a href="/agence-web-rouen">Rouen</a>
+<div class="dd"><a href="/zones" aria-haspopup="true">Zones</a><div class="dd__menu dd__menu--zones"><a href="/agence-web-rouen">Rouen<small>Notre siège, rive gauche</small></a><a href="/agence-web-le-havre">Le Havre<small>Seine-Maritime</small></a><a href="/agence-web-dieppe">Dieppe<small>Côte d'Albâtre</small></a><a href="/agence-web-evreux">Évreux<small>Eure</small></a><a href="/agence-web-louviers">Louviers<small>Eure</small></a><a href="/agence-web-elbeuf">Elbeuf<small>Métropole de Rouen</small></a><a href="/zones">Toutes nos zones<small>Seine-Maritime et Eure</small></a></div></div>
 <a class="nav__tel" href="{TEL_HREF}">{I["tel"]}{TEL}</a>
 <a class="btn btn--sm" href="/#diagnostic">Diagnostic gratuit {I["arr"]}</a>
 </nav>
@@ -73,8 +73,8 @@ def header():
 <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">{I["menu"]}</button>
 </div></header>
 <div class="mobile" role="dialog" aria-modal="true" aria-label="Menu"><div class="mobile__top"><a class="brand" href="/" aria-label="Next Business, accueil"><img src="/logo.png" alt="Next Business" width="190" height="51"></a><button class="close" aria-label="Fermer le menu">{I["x"]}</button></div>
-<div class="mobile__body"><a href="/">Accueil</a><a href="/#offre">Offre et tarifs</a><a href="/realisations">Réalisations</a><a href="/avis-clients">Avis clients</a><a href="/agence-web-rouen">Agence web à Rouen</a><a href="/zones">Toutes nos zones</a><a href="/blog">Blog</a>
-<p class="mobile__lbl">Expertise</p>{msvc}</div>
+<div class="mobile__body"><a href="/">Accueil</a><a href="/#offre">Offre et tarifs</a><a href="/realisations">Réalisations</a><a href="/avis-clients">Avis clients</a><a href="/zones">Nos zones</a><a href="/blog">Blog</a>
+<p class="mobile__lbl">Expertise</p>{msvc}<p class="mobile__lbl">Zones</p><a href="/agence-web-rouen">Rouen</a><a href="/agence-web-le-havre">Le Havre</a><a href="/agence-web-dieppe">Dieppe</a><a href="/agence-web-evreux">Évreux</a></div>
 <div class="mobile__cta"><a href="{TEL_HREF}">{I["tel"]}Appeler</a><a href="{WA}">{I["msg"]}WhatsApp</a><a class="m-diag" href="/#diagnostic">{I["diag"]}Mon diagnostic gratuit</a></div></div>
 <div class="dock"><a class="d-tel" href="{TEL_HREF}" aria-label="Appeler Next Business">{I["tel"]}</a><a class="d-diag" href="/#diagnostic">{I["diag"]}Mon diagnostic gratuit</a></div>
 '''

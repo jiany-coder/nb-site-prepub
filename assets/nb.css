@@ -318,3 +318,6 @@ a.card{transition:transform .25s,border-color .25s,box-shadow .25s}a.card:hover{
 figure{margin:0}
 .rating__big .g{width:40px;height:40px;flex:0 0 40px}
 .gbadge svg.g{width:30px;height:30px}
+
+.dd__menu--zones{width:min(460px,92vw)}
+.mobile__body .mobile__lbl+a{border-top:0}
